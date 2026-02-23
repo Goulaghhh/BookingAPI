@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BookingAPI.Core/BookingAPI.Core.csproj" />
+  <Project Path="BookingAPI.Infrastructure/BookingAPI.Infrastructure.csproj" />
+  <Project Path="BookingAPI/BookingAPI.csproj" />
+</Solution>
